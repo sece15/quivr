@@ -1,7 +1,7 @@
 -i https://pypi.org/simple
 # Ensure PyTorch, along with its required dependencies, is explicitly installed in 'CPU-only' mode to optimize compatibility and performance for systems without GPU support.
 --extra-index-url https://download.pytorch.org/whl/cpu
-aiohttp==3.9.5; python_version >= '3.8'
+aiohttp==3.14.4; python_version >= '3.8'
 aiosignal==1.3.1; python_version >= '3.7'
 amqp==5.2.0; python_version >= '3.6'
 annotated-types==0.6.0; python_version >= '3.8'
@@ -41,7 +41,7 @@ dataclasses-json==0.6.5; python_version >= '3.7' and python_version < '4.0'
 datasets==2.19.1; python_full_version >= '3.8.0'
 debugpy==1.8.1; python_version >= '3.8'
 decorator==5.1.1; python_version >= '3.5'
-deepdiff==7.0.1; python_version >= '3.8'
+deepdiff==8.6.2; python_version >= '3.8'
 defusedxml==0.7.1; python_version >= '2.7' and python_version not in '3.0, 3.1, 3.2, 3.3, 3.4'
 deprecated==1.2.14; python_version >= '2.7' and python_version not in '3.0, 3.1, 3.2, 3.3'
 deprecation==2.1.0
@@ -77,7 +77,7 @@ fpdf2==2.7.8; python_version >= '3.7'
 frozenlist==1.4.1; python_version >= '3.8'
 fsspec[http]==2024.3.1; python_version >= '3.8'
 gitdb==4.0.11; python_version >= '3.7'
-gitpython==3.1.43; python_version >= '3.7'
+gitpython==3.2.1; python_version >= '3.7'
 google-api-core[grpc]==2.19.0; python_version >= '3.7'
 google-auth==2.29.0; python_version >= '3.7'
 google-cloud-vision==3.7.2
@@ -120,7 +120,7 @@ langfuse==2.29.3; python_version < '4.0' and python_full_version >= '3.8.1'
 langgraph==0.0.48; python_version < '4.0' and python_full_version >= '3.9.0'
 langsmith==0.1.56; python_version < '4.0' and python_full_version >= '3.8.1'
 layoutparser[layoutmodels,tesseract]==0.3.4; python_version >= '3.6'
-litellm==1.36.4; python_version not in '2.7, 3.0, 3.1, 3.2, 3.3, 3.4, 3.5, 3.6, 3.7' and python_version >= '3.8'
+litellm==1.101.3; python_version not in '2.7, 3.0, 3.1, 3.2, 3.3, 3.4, 3.5, 3.6, 3.7' and python_version >= '3.8'
 llama-cpp-python==0.2.67; python_version >= '3.8'
 llama-index==0.10.35; python_version < '4.0' and python_full_version >= '3.8.1'
 llama-index-agent-openai==0.2.4; python_version < '4.0' and python_full_version >= '3.8.1'
@@ -138,7 +138,7 @@ llama-index-readers-llama-parse==0.1.4; python_version < '4.0' and python_full_v
 llama-parse==0.4.2; python_version < '4.0' and python_full_version >= '3.8.1'
 llamaindex-py-client==0.1.19; python_version >= '3.8' and python_version < '4'
 lxml[html_clean]==5.2.1; python_version >= '3.6'
-lxml-html-clean==0.1.1
+lxml-html-clean==0.4.7
 markdown==3.6
 markdown-it-py==3.0.0; python_version >= '3.8'
 markupsafe==2.1.5; python_version >= '3.7'
@@ -155,12 +155,12 @@ mypy-extensions==1.0.0; python_version >= '3.5'
 nest-asyncio==1.6.0; python_version >= '3.5'
 networkx==3.3
 newspaper3k==0.2.8
-nltk==3.8.1; python_version >= '3.7'
+nltk==3.10.4; python_version >= '3.7'
 nodeenv==1.8.0; python_version >= '2.7' and python_version not in '3.0, 3.1, 3.2, 3.3, 3.4, 3.5, 3.6'
 numpy==1.26.4; python_version >= '3.9'
 olefile==0.47; python_version >= '2.7' and python_version not in '3.0, 3.1, 3.2, 3.3, 3.4'
 omegaconf==2.3.0; python_version >= '3.6'
-onnx==1.16.0
+onnx==1.22.0
 onnxruntime==1.17.3
 openai==1.27.0; python_full_version >= '3.7.1'
 opencv-python==4.9.0.80; python_version >= '3.6'
@@ -175,7 +175,7 @@ pdf2image==1.17.0
 pdfminer.six==20231228
 pdfplumber==0.11.0; python_version >= '3.8'
 pikepdf==8.15.1
-pillow==10.3.0; python_version >= '3.8'
+pillow==12.3.0; python_version >= '3.8'
 pillow-heif==0.16.0
 platformdirs==4.2.1; python_version >= '3.8'
 playwright==1.43.0; python_version >= '3.8'
@@ -193,7 +193,7 @@ psycopg2-binary==2.9.9; python_version >= '3.7'
 py==1.11.0; python_version >= '2.7' and python_version not in '3.0, 3.1, 3.2, 3.3, 3.4'
 pyarrow==16.0.0; python_version >= '3.8'
 pyarrow-hotfix==0.6; python_version >= '3.5'
-pyasn1==0.6.0; python_version >= '3.8'
+pyasn1==0.6.5; python_version >= '3.8'
 pyasn1-modules==0.4.0; python_version >= '3.8'
 pycocotools==2.0.7; python_version >= '3.5'
 pycodestyle==2.11.1; python_version >= '3.8'
@@ -208,7 +208,7 @@ pygments==2.18.0; python_version >= '3.8'
 pyinstrument==4.6.2; python_version >= '3.7'
 pypandoc==1.13; python_version >= '3.6'
 pyparsing==3.1.2; python_full_version >= '3.6.8'
-pypdf==4.2.0; python_version >= '3.6'
+pypdf==6.21.4; python_version >= '3.6'
 pypdfium2==4.29.0; python_version >= '3.6'
 pyright==1.1.362; python_version >= '3.7'
 pysbd==0.3.4; python_version >= '3'
@@ -266,7 +266,7 @@ timm==0.9.16; python_version >= '3.8'
 tinysegmenter==0.3
 tldextract==5.1.2; python_version >= '3.8'
 tokenizers==0.19.1; python_version >= '3.7'
-torch==2.3.0
+torch==2.12.1+cpu
 torchvision==0.18.0
 tornado==6.4; python_version >= '3.8'
 tqdm==4.66.4; python_version >= '3.7'
